@@ -349,9 +349,10 @@ body {
     );
 
     display: flex;
+    width: fit-content;            /* only as wide as its columns */
     gap: var(--gap);
     padding: var(--pad);
-    margin-top: calc(var(--cell-size) + 14px); /* room for the ghost token */
+    margin: calc(var(--cell-size) + 14px) auto 0; /* room for the ghost token + centered */
     background: var(--board);
     border-radius: 18px;
     border-bottom: 10px solid var(--board-edge);
