@@ -1,5 +1,5 @@
 import {useState} from "react";
-import {boardFull, createBoard, findLowestEmptyRow, winningCondition} from "./game logic.jsx";
+import {boardFull, createBoard, findLowestEmptyRow, winningCondition} from "./game_logic.jsx";
 import Board from "./Board.jsx";
 import StatusBar from "./StatusBar.jsx";
 
