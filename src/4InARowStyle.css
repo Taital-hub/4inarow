@@ -241,7 +241,7 @@ body::after {
     right: 0;
     top: -30%;
     height: 30%;
-    background: linear-gradient(to bottom, transparent, rgba(182, 255, 59, 0.08), transparent);
+    background: linear-gradient(to bottom, transparent, rgba(166, 255, 46, 0.08), transparent);
     animation: scan 4s linear infinite;
     pointer-events: none;
 }
@@ -259,7 +259,7 @@ body::after {
     text-transform: uppercase;
     text-align: center;
     color: var(--neon-b);
-    text-shadow: 0 0 10px rgba(182, 255, 59, 0.6);
+    text-shadow: 0 0 10px rgba(166, 255, 46, 0.6);
 }
 
 .setup-title::after {
@@ -327,7 +327,7 @@ body::after {
 .setup-field input:focus {
     outline: none;
     border-color: var(--neon-b);
-    box-shadow: 0 0 12px rgba(182, 255, 59, 0.35);
+    box-shadow: 0 0 12px rgba(166, 255, 46, 0.35);
 }
 
 .setup-hint {
@@ -408,7 +408,7 @@ body::after {
 }
 
 .btn-secondary {
-    background: rgba(255, 46, 166, 0.12);
+    background: rgba(255, 122, 26, 0.12);
     color: var(--neon-a);
     box-shadow: inset 0 0 0 2px var(--neon-a);
 }
@@ -462,7 +462,7 @@ body::after {
     color: var(--neon-b);
     border-color: var(--neon-b);
     font-size: 1.3rem;
-    text-shadow: 0 0 10px rgba(182, 255, 59, 0.7);
+    text-shadow: 0 0 10px rgba(166, 255, 46, 0.7);
     animation: pop 0.4s ease-out, flicker 2.5s infinite;
 }
 
@@ -531,7 +531,7 @@ body::after {
     font-size: 1.3rem;
     font-weight: 800;
     color: var(--neon-b);
-    text-shadow: 0 0 8px rgba(182, 255, 59, 0.6);
+    text-shadow: 0 0 8px rgba(166, 255, 46, 0.6);
 }
 
 /* ---------- 9. Board ---------- */
@@ -605,7 +605,7 @@ body::after {
 
 .column:hover {
     background: var(--column-hover);
-    box-shadow: inset 0 0 0 1px rgba(182, 255, 59, 0.35);
+    box-shadow: inset 0 0 0 1px rgba(166, 255, 46, 0.35);
 }
 
 /* ---------- 12. Cells (dark sockets) ---------- */
@@ -701,7 +701,7 @@ body::after {
     font-weight: 800;
     cursor: pointer;
     clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
-    box-shadow: 0 0 16px rgba(182, 255, 59, 0.7);
+    box-shadow: 0 0 16px rgba(166, 255, 46, 0.7);
     transition: transform 0.12s, background 0.15s;
 }
 
@@ -733,7 +733,7 @@ body::after {
     border: 1px solid var(--neon-a);
     padding: 26px 30px;
     clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px));
-    box-shadow: inset 0 0 50px rgba(255, 46, 166, 0.15);
+    box-shadow: inset 0 0 50px rgba(255, 122, 26, 0.12);
     animation: modal-in 0.25s ease-out;
 }
 
@@ -802,7 +802,7 @@ body::after {
 
 .feature-item:hover {
     border-color: var(--neon-b);
-    box-shadow: inset 0 0 16px rgba(182, 255, 59, 0.2);
+    box-shadow: inset 0 0 16px rgba(166, 255, 46, 0.2);
 }
 
 .feature-icon {

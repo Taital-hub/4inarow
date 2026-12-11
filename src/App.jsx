@@ -5,8 +5,8 @@ import SetUpScreen from "./SetUpScreen.jsx";
 import FeaturesInfo from "./FeaturesInfo.jsx";
 
 function App () {
-
     const [settings, setSettings] = useState(null)
+    const [isPlaying, setIsPlaying] = useState(false)
     const [player1TokenCount,setPlayer1TokenCount] = useState(0)
     const [player2TokenCount, setPlayer2TokenCount]= useState(0)
     const [modal, setModal] = useState(true)
@@ -14,10 +14,11 @@ function App () {
     function handleStart (boardRow,boardCol,player1Colors ,player2Colors) {
         const tempSettings = {boardRow,boardCol,player1Colors,player2Colors};
         setSettings(tempSettings);
+        setIsPlaying(true)
     }
 
     function backToSettings () {
-        setSettings(null);
+        setIsPlaying(false)
     }
 
     function tokenCountAdd (player1NewTokens,player2NewTokens) {
@@ -35,10 +36,10 @@ function App () {
                 <button className="help-button" onClick={()=>{setModal(true)}}>
                     ?
                 </button>
-                {modal === true && <FeaturesInfo modalShowFalse={modalShowFalse}/>}
+                {modal && <FeaturesInfo modalShowFalse={modalShowFalse}/>}
                 {
-                    settings === null
-                        ? <SetUpScreen handleStart={handleStart}/>
+                    isPlaying === false
+                        ? <SetUpScreen handleStart={handleStart} settings={settings}/>
                         : <Game boardRow={settings.boardRow} boardCol={settings.boardCol}
                                 player1Colors={settings.player1Colors} player2Colors={settings.player2Colors}
                                 backToSettings={backToSettings} tokenCountAdd={tokenCountAdd}
@@ -47,4 +48,3 @@ function App () {
             </main>
         );
 } export default App;
-

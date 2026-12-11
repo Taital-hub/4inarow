@@ -12,7 +12,7 @@ function Game({boardRow,boardCol,player1Colors,player2Colors
     const [result, setResult] = useState(null)
     const playerColors = [null,player1Colors,player2Colors]
 
-    function handelClick (columnIndex){
+    function handleClick (columnIndex){
         if(result !== null){
             return;
         }
@@ -23,7 +23,7 @@ function Game({boardRow,boardCol,player1Colors,player2Colors
             const tempBoard = [...board];
             const tempRow = [...board[emptyRow]];
             tempBoard[emptyRow] = tempRow;
-            tempBoard[emptyRow][columnIndex] = {playerNum: player , isWinning: false};
+            tempBoard[emptyRow][columnIndex] = {playerNum: player};
             if(winningCondition(tempBoard,emptyRow,columnIndex,player)){
                 const player1 = countTokens(tempBoard,1)
                 const player2 = countTokens(tempBoard,2)
@@ -50,7 +50,7 @@ function Game({boardRow,boardCol,player1Colors,player2Colors
     return (
         <div className="game">
             <StatusBar player={player} result={result} playerColors={playerColors}/>
-            <Board board={board} handelClick={handelClick} playerColors={playerColors}/>
+            <Board board={board} handleClick={handleClick} playerColors={playerColors}/>
             <Scoreboard player={player} playerColors={playerColors}
                         player1TokenCount={player1TokenCount} player2TokenCount={player2TokenCount}/>
             <div className="game-controls">

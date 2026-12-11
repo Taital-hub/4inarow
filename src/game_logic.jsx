@@ -3,7 +3,7 @@ export function createBoard(boardRow,boardCol){
     for (let i = 0; i < boardRow; i++) {
         const row =[]
         for (let j = 0; j < boardCol; j++) {
-            row.push({playerNum: null, isWinning: false})
+            row.push({playerNum: null})
         }
         tempBoard.push(row)
     }

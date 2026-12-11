@@ -12,7 +12,7 @@ function StatusBar ({player, result , playerColors}) {
     if (result === -1){
         return (
             <div className="status-bar is-draw">
-                its a draw!
+                It's a draw!
             </div>
         )
     }
@@ -20,7 +20,7 @@ function StatusBar ({player, result , playerColors}) {
     return(
      <div className="status-bar">
          <div className={"status-token color-" + playerColors[player] }/>
-         player {player} turn
+         Player {player}'s turn
      </div>
     )
 

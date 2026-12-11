@@ -1,8 +1,8 @@
 function FeaturesInfo ({modalShowFalse}) {
-    const arr = Array.from({length:16})
+    const demoCells = Array.from({length:16})
     const features = [
         {icon:"▦", name: "board size change", description:"In settings you can change the size of the board to whatever you like. " +
-                "As long as the parameters are between 4 to 12, So the board can abide by the rules of 4 in a row"}
+                "As long as the parameters are between 4 and 12, so the board can abide by the rules of 4 in a row"}
         ,{icon:"◐", name: "change player colors", description:"In settings, each player picks a token color. " +
                 "A color taken by one player is blocked for the other until it's released."}
         ,{icon:"Σ", name: "scores", description:"At the end of each game, the tokens placed on the board by each player are " +
@@ -36,7 +36,7 @@ function FeaturesInfo ({modalShowFalse}) {
                         <div className="demo-wrap">
                             <div className="demo-board">
                                 {
-                                    arr.map((_,index) => {
+                                    demoCells.map((_,index) => {
                                         return <div key={index} className="demo-cell"/>
                                     })
                                 }
