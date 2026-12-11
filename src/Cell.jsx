@@ -1,11 +1,12 @@
-function Cell ({cell , rowIndex}){
+function Cell ({cell , rowIndex, playerColors}) {
     return (
         <div className="cell">
             {
                 cell.playerNum !== null &&
-                <div className={"token "
-                + ( cell.playerNum === 1 ? "color-red" : "color-yellow" ) + " drop-"+ rowIndex}/>
+                <div className={"token color-"
+                + playerColors[cell.playerNum] + " drop-"+ rowIndex}/>
             }
         </div>
     )
 } export default Cell;
+

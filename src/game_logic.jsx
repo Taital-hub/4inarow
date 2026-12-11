@@ -67,3 +67,16 @@ export function boardFull (board){
     }
     return true;
 }
+
+export function countTokens (board,player){
+    let count = 0;
+    for (let i = board.length-1; i>=0 ; i--) {
+        for (let j = 0; j < board[0].length; j++) {
+            if (board[i][j].playerNum === player){
+                count+=1;
+            }
+        }
+    }
+    return count;
+}
+

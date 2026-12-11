@@ -1,9 +1,9 @@
-function StatusBar ({player, result}) {
+function StatusBar ({player, result , playerColors}) {
 
     if (result === 1|| result === 2){
         return (
             <div className="status-bar is-win">
-                <div className={"status-token " + (result === 1 ? "color-red" : "color-yellow")}/>
+                <div className={"status-token color-" + playerColors[result]}/>
                 player {result} wins!
             </div>
         )
@@ -19,9 +19,10 @@ function StatusBar ({player, result}) {
 
     return(
      <div className="status-bar">
-         <div className={"status-token " + ( player === 1 ? "color-red" : "color-yellow" )}/>
+         <div className={"status-token color-" + playerColors[player] }/>
          player {player}s turn
      </div>
     )
 
 } export default StatusBar;
+
