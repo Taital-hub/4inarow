@@ -20,7 +20,7 @@ function StatusBar ({player, result , playerColors}) {
     return(
      <div className="status-bar">
          <div className={"status-token color-" + playerColors[player] }/>
-         player {player}s turn
+         player {player} turn
      </div>
     )
 

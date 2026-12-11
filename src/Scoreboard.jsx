@@ -1,26 +1,21 @@
 function Scoreboard({player,playerColors,player1TokenCount,player2TokenCount}) {
+    const playerNumber = [1,2]
+    const totals = [null,player1TokenCount,player2TokenCount]
     return (
         <div className="scoreboard">
-            <div className={"score-card" + (player === 1 ? " is-current" : "") }>
-                <div className={"score-token color-" + playerColors[1] }></div>
-                <span className={"score-name"}>
-                player {1}
-            </span>
-                <span className={"score-points"}>
-                {player1TokenCount}
-            </span>
+            {
+                playerNumber.map((number)=>(
+                    <div key={number} className={"score-card" + (player === number ? " is-current" : "") }>
+                        <div className={"score-token color-" + playerColors[number] }></div>
+                        <span className={"score-name"}>
+                            player {number}
+                        </span>
+                        <span className={"score-points"}>
+                            {totals[number]} points
+                        </span>
+                    </div>
+                ))
+            }
             </div>
-            <div className={"score-card" + (player === 2 ? " is-current" : "") }>
-                <div className={"score-token color-" + playerColors[2] }></div>
-                <span className={"score-name"}>
-                player {2}
-            </span>
-                <span className={"score-points"}>
-                {player2TokenCount}
-            </span>
-            </div>
-        </div>
-
     )
 } export default Scoreboard;
-
