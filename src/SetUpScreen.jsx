@@ -1,11 +1,12 @@
 import {useState} from "react";
+import ColorPicking from "./ColorPicking.jsx";
 
 function SetUpScreen({handleStart}) {
     const [boardRow, setBoardRow] = useState(6);
     const [boardCol, setBoardCol] = useState(7);
     const [player1Color, setPlayer1Color] = useState("red");
     const [player2Color, setPlayer2Color] = useState("yellow");
-    const colors = ["red", "yellow", "green", "orange", "purple", "pink", "cyan"]
+
     return (
         <form className="setup-screen">
             <h1 className="setup-title">Set up screen</h1>
@@ -33,29 +34,12 @@ function SetUpScreen({handleStart}) {
             <p className="setup-section-title">
                 players 1 colors :
             </p>
-            <div className="color-picker">
-                {
-                    colors.map((color) => (
-                        <button type="button" key={color} className={"color-swatch color-" + color + (color === player1Color ? " is-selected" : "" )}
-                                disabled={color === player2Color } onClick={()=>{setPlayer1Color(color)}}>
-                        </button>
-                    ))
-                }
-            </div>
-
+            <ColorPicking selectedColor={player1Color} takenColor={player2Color} onPick={setPlayer1Color} />
 
             <p className="setup-section-title">
                 players 2 colors:
             </p>
-            <div className="color-picker">
-                {
-                    colors.map((color) => (
-                        <button type="button" key={color} className={"color-swatch color-" + color + (color === player2Color ? " is-selected" : "" )}
-                                disabled={color === player1Color } onClick={()=>{setPlayer2Color(color)}}>
-                        </button>
-                    ))
-                }
-            </div>
+            <ColorPicking selectedColor={player2Color} takenColor={player1Color} onPick={setPlayer2Color}/>
 
             <button  type="button" className="btn btn-primary btn-block"
                      disabled={ (boardRow < 4 || boardRow > 12) || (boardCol < 4 || boardCol > 12) }
